@@ -28,14 +28,18 @@ here are that partnership in practice.
 
 ## 🚀 Featured project
 
-### TheosWin
+### [TheosWin](https://github.com/CacheW/TheosWin)
 An improved **native-Windows iOS build toolchain**. Extends Theos-for-Windows with
 **Swift cross-compilation**, **multi-SDK** support (iOS 16.5 / 18.6 / 26.5),
 **RootHide** packaging, and a **reproducible pinned toolchain** — so you can build
 iOS tweaks, dylibs, and apps on Windows with no Mac and no WSL. Proven end-to-end
 on real devices.
 
-> More projects are in private development. Reach out if you'd like to collaborate.
+> More projects are in private development.
+
+## 📬 Contact
+
+Ideas, questions, or collaboration → Telegram **[@DarkLunaios](https://t.me/DarkLunaios)**
 
 ---
 
